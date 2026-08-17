@@ -1,0 +1,19 @@
+
+% Posicion inicial
+#1=0 #2=0
+
+% Longitud (¡con signo!): zona laser ON / laseo en muestra / laser OFF
+
+% Velocidad de los ejes durante el proceso. Esta velocidad está limitada por la velocidad de los ejes en Match3
+#6=500 #7=200 #8=100 #9=1500
+
+G90G21
+%G00 X0 Y0 F#9
+G91
+
+%PASADA 1
+G01 X50 Y0 F#6 M03
+G01 X-50 Y5 Z0.1 M05
+
+M30
+ 
